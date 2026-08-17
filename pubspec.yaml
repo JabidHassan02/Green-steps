@@ -1,0 +1,46 @@
+name: final_project
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.1 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase & auth
+  firebase_core: any
+  firebase_auth: any
+  google_sign_in: any
+  supabase_flutter: ^2.10.0
+  intl: ^0.20.2
+
+  # SVG rendering
+  flutter_svg: ^2.0.10+1
+
+  # Maps + permissions
+  google_maps_flutter: ^2.7.0
+  geolocator: ^10.1.0
+
+  fl_chart: ^1.1.0
+  image_picker: any
+  flutter_launcher_icons: ^0.14.4
+
+dependency_overrides:
+  # Remove this block if you've upgraded Flutter and it already brings vector_math 2.2.0+
+  vector_math: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter_icons:
+  android: true
+  image_path: "assets/icon.png"
+
+flutter:
+  uses-material-design: true
